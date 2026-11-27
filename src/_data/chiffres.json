@@ -1,0 +1,44 @@
+{
+  "macro": {
+    "source": "ec-forecast",
+    "annees": ["2026", "2027", "2028"],
+    "lignes": [
+      {"label": "Croissance du PIB réel (%)", "valeurs": [0.7, 0.8, 1.2]},
+      {"label": "Inflation IPCH (%)", "valeurs": [3.6, 3.2, 2.5]},
+      {"label": "Solde public (% du PIB)", "valeurs": [-5.2, -5.5, -5.7]},
+      {"label": "Dette publique brute (% du PIB)", "valeurs": [111.2, 113.4, 115.8]}
+    ],
+    "note": "Prévisions d'automne de la Commission européenne (17 novembre 2026), à politique inchangée. Le déficit de 2025 est estimé à 5,2 % du PIB."
+  },
+  "enchere": [
+    {"qui": "Accord de novembre 2025", "montant": 9.2, "src": "rapport-a", "note": "Effort d'ici 2029"},
+    {"qui": "FEB/VBO (été 2026)", "montant": 7.7, "src": "rapport-b", "note": "Effort fédéral jugé nécessaire"},
+    {"qui": "Socle du kern (automne 2026)", "montant": 10, "src": "avenir-10md", "note": "Base de négociation d'ici 2029"},
+    {"qui": "BNB – Pierre Wunsch", "montant": 11, "src": "21news-bnb", "note": "Assainissement réclamé"},
+    {"qui": "Convocation du 30/11 (Business AM)", "montant": 11, "src": "businessam-11md", "note": "Objectif évoqué pour lundi"},
+    {"qui": "Sammy Mahdi (24/11)", "montant": 13, "src": "dh-13md", "note": "Effort élargi annoncé"},
+    {"qui": "Les Engagés", "montant": 14, "src": "dh-13md", "note": "« Élargir le cadre »"},
+    {"qui": "Anders", "montant": 16, "src": "businessam-anders", "note": "Condition d'entrée"},
+    {"qui": "De Wever (long terme)", "montant": 20, "src": "rapport-b", "note": "Besoin total évoqué devant la N-VA"}
+  ],
+  "epaules": {"montant": 1.15, "src": "daardaar-lutte", "texte": "Contribution des « épaules les plus larges » dans le tableau discuté, selon HLN. Les Engagés revendiquent « plus de 1,2 milliard » obtenus. À comparer à un effort de 10 à 13 milliards."},
+  "notes": [
+    {"agence": "Fitch", "note": "A+", "detail": "Dégradée de AA- en juin 2025, la plus basse depuis au moins 30 ans. Confirmée en 2026.", "src": "hespress-fitch"},
+    {"agence": "Moody's", "note": "A1", "detail": "Dégradée de Aa3 en avril 2026, perspective stable.", "src": "rapport-a"}
+  ],
+  "sondages": [
+    {"titre": "Flandre – sondage éclair HLN/VTM (27 novembre, environ 1 000 répondants)", "src": "libre-sondage", "items": [
+      {"p": "vb", "v": 28.5}, {"p": "nva", "v": 21.9}, {"p": "vooruit", "v": 13.2}, {"p": "cdv", "v": 12.4}, {"p": "ptb", "v": 10.9}, {"p": "anders", "v": 5.9}, {"p": "groen", "v": 5.8}
+    ]},
+    {"titre": "Flandre – Grand Baromètre Ipsos (septembre 2026)", "src": "aa-ipsos", "items": [
+      {"p": "vb", "v": 27.8}, {"p": "nva", "v": 23.0}, {"p": "cdv", "v": 13.3}, {"p": "vooruit", "v": 12.9}
+    ]},
+    {"titre": "Wallonie – baromètre Dedicated (5-16 novembre)", "src": "dh-sondage-dedicated", "items": [
+      {"p": "ps", "v": 27.1}, {"p": "mr", "v": 19.1}, {"p": "ptb", "v": 18.2}
+    ]},
+    {"titre": "Bruxelles – baromètre Dedicated (5-16 novembre)", "src": "dh-sondage-dedicated", "items": [
+      {"p": "ptb", "v": 22.4}, {"p": "ps", "v": 21.1, "label": "Famille socialiste"}
+    ]}
+  ],
+  "ras_le_bol": {"valeur": 90, "src": "libre-sondage", "texte": "des Flamands interrogés disent en avoir assez des disputes rue de la Loi."}
+}

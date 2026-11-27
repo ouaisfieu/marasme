@@ -1,0 +1,24 @@
+{
+  "name": "marasme",
+  "version": "1.0.0",
+  "description": "Observatoire indépendant de la crise politique belge (2026)",
+  "scripts": {
+    "build": "eleventy",
+    "serve": "eleventy --serve"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ouaisfieu/marasme.git"
+  },
+  "author": "",
+  "license": "CC-BY-SA-4.0",
+  "bugs": {
+    "url": "https://github.com/ouaisfieu/marasme/issues"
+  },
+  "homepage": "https://github.com/ouaisfieu/marasme#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  },
+  "type": "module",
+  "private": true
+}

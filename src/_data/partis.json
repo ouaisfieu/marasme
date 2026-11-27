@@ -1,0 +1,15 @@
+[
+  {"slug":"nva","nom":"N-VA","long":"Nieuw-Vlaamse Alliantie","communaute":"NL","camp":"majorite","couleur":"#d4a017","s2024":24,"sActuel":23,"note":"Jean-Marie Dedecker a quitté le groupe (siège désormais comme indépendant)."},
+  {"slug":"mr","nom":"MR","long":"Mouvement réformateur","communaute":"FR","camp":"majorite","couleur":"#2b6cb0","s2024":20,"sActuel":19,"note":"Michel De Maegd est passé aux Engagés (janvier 2026). Le site du MR recense 18 élus : le décompte varie d'une source à l'autre."},
+  {"slug":"le","nom":"Les Engagés","long":"Les Engagés","communaute":"FR","camp":"majorite","couleur":"#1fa39a","s2024":14,"sActuel":15,"note":"Renforcés par l'arrivée de Michel De Maegd."},
+  {"slug":"vooruit","nom":"Vooruit","long":"Vooruit (socialistes flamands)","communaute":"NL","camp":"majorite","couleur":"#d1343a","s2024":13,"sActuel":13,"note":"Seul parti de centre-gauche de la majorité. Ses 13 sièges sont indispensables."},
+  {"slug":"cdv","nom":"CD&V","long":"Christen-Democratisch en Vlaams","communaute":"NL","camp":"majorite","couleur":"#e07b28","s2024":11,"sActuel":11,"note":"Détient le Budget (Vincent Van Peteghem)."},
+  {"slug":"vb","nom":"Vlaams Belang","long":"Vlaams Belang","communaute":"NL","camp":"opposition","couleur":"#5a4a2a","s2024":20,"sActuel":20,"note":"Premier parti de Flandre dans les sondages."},
+  {"slug":"ps","nom":"PS","long":"Parti socialiste","communaute":"FR","camp":"opposition","couleur":"#b0222a","s2024":16,"sActuel":16,"note":""},
+  {"slug":"ptb","nom":"PTB-PVDA","long":"Parti du Travail de Belgique","communaute":"NAT","camp":"opposition","couleur":"#7a1018","s2024":15,"sActuel":15,"note":"Seul parti national (unitaire)."},
+  {"slug":"anders","nom":"Anders","long":"Anders (ex-Open VLD)","communaute":"NL","camp":"opposition","couleur":"#3d6fb6","s2024":7,"sActuel":7,"note":"Candidat déclaré au remplacement de Vooruit. Certains décomptes lui attribuent 8 sièges."},
+  {"slug":"groen","nom":"Groen","long":"Groen","communaute":"NL","camp":"opposition","couleur":"#4c9a2a","s2024":6,"sActuel":6,"note":""},
+  {"slug":"ecolo","nom":"Ecolo","long":"Ecolo","communaute":"FR","camp":"opposition","couleur":"#6bb04b","s2024":3,"sActuel":3,"note":""},
+  {"slug":"defi","nom":"DéFI","long":"Démocrate Fédéraliste Indépendant","communaute":"FR","camp":"opposition","couleur":"#c2185b","s2024":1,"sActuel":1,"note":""},
+  {"slug":"ind","nom":"Indépendant","long":"Jean-Marie Dedecker (ex-N-VA)","communaute":"NL","camp":"opposition","couleur":"#888888","s2024":0,"sActuel":1,"note":"Sa voix serait décisive dans une majorité de rechange avec Anders."}
+]

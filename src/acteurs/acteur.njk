@@ -1,0 +1,56 @@
+---
+layout: base.njk
+pagination:
+  data: acteurs
+  size: 1
+  alias: a
+permalink: "/acteurs/{{ a.id }}/"
+eleventyComputed:
+  titre: "{{ a.nom }}"
+  description: "{{ a.nom }} ({{ a.role }}) dans la crise politique belge : position, atouts, faiblesses, relations."
+---
+{% from "macros.njk" import sources as S, puce %}
+<p class="surtitre"><a href="/acteurs/">Acteurs</a> · {{ a.role }}</p>
+<h1>{{ a.nom }} {% if a.parti %}{{ puce(a.parti, partis) }}{% endif %}</h1>
+
+<div class="fiche">
+  <div>
+    <dl>
+      <dt>Position</dt><dd>{{ a.position }}</dd>
+      <dt>Atout</dt><dd>{{ a.atout }}</dd>
+      <dt>Faiblesse</dt><dd>{{ a.faiblesse }}</dd>
+    </dl>
+    <div class="avis"><span class="etiquette">Notre regard critique</span><p>{{ a.critique }}</p></div>
+    {{ S(a.sources, sources) }}
+
+    {% set cits = citations | filterBy("qui", a.nom) %}
+    {% if cits.length %}
+    <h2>Ses petites phrases</h2>
+    {% for c in cits %}
+    <figure class="citation {{ c.genre }}">
+      <span class="genre">{{ c.genre }}</span>
+      <blockquote>{{ c.texte }}</blockquote>
+      <figcaption>{{ c.date | dateFr }}. {{ c.contexte }}</figcaption>
+      {{ S([c.source], sources) }}
+    </figure>
+    {% endfor %}
+    {% endif %}
+  </div>
+
+  <aside class="aparte">
+    <h2>Relations</h2>
+    {% set rels = relations | involving(a.id) %}
+    {% if rels.length %}
+    <ul>
+    {% for r in rels %}
+      {% set autre = r.b if r.a == a.id else r.a %}
+      {% set o = acteurs | findBy("id", autre) %}
+      <li><span class="type {{ r.type }}" style="font:700 .6rem/1 var(--sans);text-transform:uppercase;padding:.15rem .3rem;color:#fff;border-radius:2px">{{ r.type }}</span> <a href="/acteurs/{{ autre }}/">{{ o.nom }}</a> — {{ r.label }}</li>
+    {% endfor %}
+    </ul>
+    <p class="petit"><a href="/relations/">Voir la carte complète →</a></p>
+    {% else %}
+    <p class="petit">Pas de relation directe documentée.</p>
+    {% endif %}
+  </aside>
+</div>

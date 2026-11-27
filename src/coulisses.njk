@@ -1,0 +1,57 @@
+---
+layout: base.njk
+titre: "Coulisses"
+permalink: /coulisses/
+description: "Petites phrases, kerns ratés et négociation par micro interposé. L'ambiance des coulisses de la crise belge, sources à l'appui."
+---
+{% from "macros.njk" import sources as S, puce %}
+<p class="surtitre">Coulisses</p>
+<h1>Négocier par micro interposé</h1>
+<p class="chapo">Le Palais demande de la discrétion et du respect mutuel. La rue de la Loi lui répond par des conférences de presse sans questions, des tweets en majuscules et des surnoms lancés à la télévision. Petit inventaire d'une ambiance délétère.</p>
+
+<h2>Le mur des petites phrases</h2>
+<p class="petit">Citations courtes, datées et sourcées. Les traductions du néerlandais ou de l'anglais sont signalées.</p>
+<div class="mur">
+{% for c in citations | sortByDate %}
+  <figure class="citation {{ c.genre }}">
+    <span class="genre">{{ c.genre }}</span>
+    <blockquote>{{ c.texte }}</blockquote>
+    <figcaption><b>{{ c.qui }}</b>{% if c.parti %} {{ puce(c.parti, partis) }}{% endif %}, {{ c.date | dateFr }}. {{ c.contexte }}</figcaption>
+    {{ S([c.source], sources) }}
+  </figure>
+{% endfor %}
+</div>
+
+<hr>
+
+<section class="prose">
+  <h2>Anatomie d'un kern raté : le 23 novembre</h2>
+  <p><strong>Avant 9 h 20.</strong> Maxime Prévot publie un message en majuscules, « FAKENEWS », pour démentir tout saut d'index visant les enseignants. Son porte-parole expliquera plus tard qu'il visait la désinformation du PS, que le message ne mentionnait pourtant pas. En toile de fond : une semaine plus tôt, Frank Vandenbroucke avait affirmé à la télévision que Prévot était acquis à un saut d'index supplémentaire.</p>
+  <p><strong>9 h 30.</strong> Les vice-Premiers arrivent au 16 rue de la Loi. Jan Jambon et Vincent Van Peteghem se disent prudemment optimistes.</p>
+  <p><strong>Une heure et demie plus tard.</strong> David Clarinval annonce qu'il n'y a pas d'accord, faute de « oui » de Vooruit. Il ajoute que Vandenbroucke aurait exigé des excuses des autres, et juge cela « assez délirant ». Vandenbroucke dément et ne retire rien de ses propos de la semaine précédente. D'autres participants le disent « insupportable ».</p>
+  <p><strong>11 h 30.</strong> De Wever fait rapport au Roi. Le Palais constate l'absence de progrès décisif et rappelle les vertus de la discrétion. À la sortie, le Premier ministre fixe la date fatidique du 1er janvier et convoque les présidents de parti.</p>
+  <p><strong>Pendant ce temps</strong>, la onzième action du front commun syndical paralyse l'aéroport de Bruxelles. Des heurts éclatent près de la gare du Midi, et le ministre de l'Intérieur annonce une saisine du Comité P après l'agression d'un journaliste par un policier.</p>
+  {{ S(["vrt-kern23","rtbf-manif23","bx1-quintin"], sources) }}
+
+  <div class="avis">
+    <span class="etiquette">Notre lecture</span>
+    <p>Une négociation où chaque participant commente l'échec avant même que les autres aient quitté la salle n'en est plus une. Le kern était censé être le lieu du huis clos. Il est devenu une antichambre des plateaux télé.</p>
+  </div>
+
+  <h2>Le grand bal des sorties médiatiques</h2>
+  <p><strong>16 novembre, VRT.</strong> Vandenbroucke traite Bouchez de « belgicain ringard » et le dit plus influent que lui auprès de De Wever. Pour un ministre en exercice, l'aveu d'impuissance est rare.</p>
+  <p><strong>17 novembre, Radio 1.</strong> Valerie Van Peel se demande si Vooruit veut encore un accord.</p>
+  <p><strong>24 novembre au soir.</strong> Sammy Mahdi annonce un accord des présidents sur un effort de 13 milliards. Conner Rousseau le relativise dans la foulée.</p>
+  <p><strong>25 novembre, conférence de presse sans questions.</strong> Vooruit pose ses conditions. Mahdi lui rétorque qu'on ne donne pas de conférence de presse quand on veut faire grandir la confiance, alors que lui-même venait d'annoncer un accord que tous n'avaient pas validé.</p>
+  <p><strong>27 novembre, Mortsel.</strong> Devant une centaine de militants, Rousseau qualifie de « mascarade » la réunion de lundi. Selon le chapeau de La Libre, il assure avoir tout fait en coulisses, jusqu'à dîner avec Bouchez.</p>
+  {{ S(["21news-ringard","vrt-vanpeel-wil","dh-13md","rtbf-scenarios","libre-mascarade"], sources) }}
+
+  <h2>Le déjà-vu de 2025</h2>
+  <p>Rien de tout cela n'est neuf. En novembre 2025, un kern « de moins de quatre heures » avait déjà mal tourné. Selon plusieurs sources, l'étincelle avait été l'annonce d'un déplacement de Bouchez devant des patrons de PME flamands en pleine négociation. Les partenaires jugeaient « irréalistes ou irrespectueuses » les alternatives du MR. De Wever avait brandi un ultimatum au 6 novembre avant de s'accorder 50 jours de plus. Prévot se disait alors excédé par les « shows » de Bouchez.</p>
+  <p>Un an plus tard, les rôles ont tourné : le MR a obtenu ce qu'il voulait sur la TVA, et c'est Vooruit qui joue le partenaire récalcitrant. Une source de la majorité le résumait fin octobre : « Frank Vandenbroucke fait son Bouchez ».</p>
+  {{ S(["bx1-kern2025","bx1-grosfilley","belga-prevot-shows","dh-fait-son-bouchez"], sources) }}
+
+  <h2>Un climat qui déborde des partis</h2>
+  <p>La polarisation gagne tout le monde. En mars, un tract du PTB présentait Prévot et Bouchez en criminels sous le titre « Wanted ». En novembre, Voka et Unizo ont organisé une contre-mobilisation numérique qui revendique une participation équivalente à celle de la manifestation syndicale. Résultat dans l'opinion : selon le sondage éclair HLN/VTM, 90 % des Flamands interrogés disent en avoir assez des disputes.</p>
+  {{ S(["dh-wanted","voka-actie","libre-sondage"], sources) }}
+</section>

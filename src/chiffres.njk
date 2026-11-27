@@ -1,0 +1,65 @@
+---
+layout: base.njk
+titre: "Chiffres"
+permalink: /chiffres/
+description: "Dette, déficit, surenchère des milliards, notes et sondages. Les chiffres de la crise belge, sourcés."
+---
+{% from "macros.njk" import sources as S, puce %}
+<p class="surtitre">Chiffres</p>
+<h1>La surenchère des milliards</h1>
+<p class="chapo">Tout le monde s'accorde sur un point : la trajectoire budgétaire n'est pas soutenable. Le désaccord porte sur le montant de l'effort et, surtout, sur qui le paie.</p>
+
+<h2>Le cadre macroéconomique</h2>
+<table class="tableau">
+  <thead><tr><th>Indicateur</th>{% for an in chiffres.macro.annees %}<th>{{ an }}</th>{% endfor %}</tr></thead>
+  <tbody>
+  {% for l in chiffres.macro.lignes %}
+    <tr><td>{{ l.label }}</td>{% for v in l.valeurs %}<td class="{% if v < 0 %}neg{% endif %}">{{ v | string | replace(".", ",") }}</td>{% endfor %}</tr>
+  {% endfor %}
+  </tbody>
+</table>
+<p class="petit">{{ chiffres.macro.note }}</p>
+{{ S([chiffres.macro.source, "ec-edp", "bt-ec-talks"], sources) }}
+
+<h2>Combien faut-il trouver ? Ça dépend de qui parle</h2>
+<p class="prose">Effort budgétaire évoqué, en milliards d'euros, à l'horizon 2029 sauf mention contraire. Aucun de ces montants n'est figé.</p>
+<ul class="barres">
+{% for e in chiffres.enchere %}
+  <li><span>{{ e.qui }}<small>{{ e.note }}</small></span>
+    <span class="piste"><span class="barre{% if e.montant >= 13 %} rouge{% endif %}" style="width: {{ (e.montant / 20 * 100) | round(1) }}%">{{ e.montant | string | replace(".", ",") }}</span></span></li>
+{% endfor %}
+</ul>
+<div class="sources">Sources :
+{% for e in chiffres.enchere %}{% set s = e.src | src(sources) %}{% if s.url %}<a href="{{ s.url }}" rel="noopener noreferrer nofollow" target="_blank">{{ s.media }}</a>{% else %}<a href="/methode/#dossiers">{{ s.media }}</a>{% endif %}{% if not loop.last %}<span class="sep">·</span>{% endif %}{% endfor %}
+</div>
+
+<div class="une" style="margin-top:2.5rem">
+  <div class="prose">
+    <h2 style="margin-top:0">Les « épaules les plus larges »</h2>
+    <p class="grand-chiffre">{{ chiffres.epaules.montant | string | replace(".", ",") }}&nbsp;Md</p>
+    <p>{{ chiffres.epaules.texte }}</p>
+    {{ S([chiffres.epaules.src, "rapport-a"], sources) }}
+    <div class="avis"><span class="etiquette">Notre lecture</span><p>Environ un dixième de l'effort. C'est assez pour que le MR crie à la rage taxatoire, trop peu pour que Vooruit puisse parler de justice fiscale. Une contribution des plus aisés qui ne satisfait personne, voilà le cœur du blocage.</p></div>
+  </div>
+  <div>
+    <h2 style="margin-top:0">Ras-le-bol</h2>
+    <p class="grand-chiffre">{{ chiffres.ras_le_bol.valeur }}&nbsp;%</p>
+    <p>{{ chiffres.ras_le_bol.texte }}</p>
+    {{ S([chiffres.ras_le_bol.src], sources) }}
+    <h3 style="margin-top:1.5rem">Notes souveraines</h3>
+    {% for n in chiffres.notes %}<p><strong>{{ n.agence }} : {{ n.note }}</strong>. {{ n.detail }}</p>{{ S([n.src], sources) }}{% endfor %}
+  </div>
+</div>
+
+<h2>Si l'on revotait demain</h2>
+<p class="prose">Les sondages ne prédisent pas une élection, mais ils pèsent sur le calcul de chaque parti : ils expliquent pourquoi presque personne dans la majorité ne veut retourner aux urnes.</p>
+{% for sd in chiffres.sondages %}
+<h3>{{ sd.titre }}</h3>
+<ul class="barres">
+  {% for it in sd.items %}{% set p = partis | findBy("slug", it.p) %}
+  <li><span>{{ it.label or p.nom }}</span><span class="piste"><span class="barre" style="width: {{ (it.v / 30 * 100) | round(1) }}%; background: {{ p.couleur }}; color: #fff">{{ it.v | string | replace(".", ",") }}</span></span></li>
+  {% endfor %}
+</ul>
+{{ S([sd.src], sources) }}
+{% endfor %}
+<p class="petit">Le sondage éclair du 27 novembre porte sur environ 1 000 répondants. L'institut et la marge d'erreur n'étaient pas accessibles publiquement.</p>

@@ -1,0 +1,79 @@
+---
+layout: base.njk
+titre: "État des lieux"
+---
+{% from "macros.njk" import sources as S, puce %}
+
+<section class="une">
+  <div>
+    <p class="surtitre">État des lieux · {{ site.miseAJour | dateFr }}</p>
+    <h1>Ni tombé, ni sauvé : le gouvernement Arizona vit <em>sous perfusion royale</em>.</h1>
+    <p class="chapo">Démission présentée le 2 novembre, refusée le 6 par le Roi, puis ultimatum fixé au 31 décembre par le Premier ministre lui-même. Quatre partis sur cinq sont d'accord sur la base de travail, le cinquième fait monter les enchères. Un mois plus tard, la Belgique a toujours un gouvernement, mais pas de budget.</p>
+
+    <ol class="tldr">
+      <li><strong>Le statut</strong>Le gouvernement De Wever est en fonction, mais sous condition. Sans accord budgétaire avant l'entrée en vigueur des douzièmes provisoires le 1er janvier 2027, il ne pourra « de facto plus gouverner », selon son propre chef.
+        {{ S(["avenir-1janvier","avenir-refus"], sources) }}</li>
+      <li><strong>Le nœud</strong>Un clivage gauche-droite classique sur la répartition d'un effort d'au moins 10 milliards d'euros d'ici 2029, peut-être 13. Le MR a obtenu à la mi-octobre le retrait de la réforme de la TVA. Vooruit exige maintenant le même traitement sur l'index et sur la fiscalité des grandes fortunes.
+        {{ S(["vrt-fr-tva","dh-13md","avenir-conditions"], sources) }}</li>
+      <li><strong>Le prochain acte</strong>Lundi 30 novembre à 14 h, réunion des cinq présidents de parti. Conner Rousseau n'y viendra pas sans garanties : il parle d'une « mascarade ».
+        {{ S(["avenir-lundi","libre-mascarade"], sources) }}</li>
+    </ol>
+  </div>
+
+  <aside class="compteurs" aria-label="Comptes à rebours">
+    <div class="compteur urgent">
+      <div class="lbl">Avant l'échéance du 31 décembre</div>
+      <div class="val" data-compte="{{ site.echeance }}">—</div>
+      <div class="desc">Ensuite, douzièmes provisoires et fin annoncée du gouvernement.</div>
+    </div>
+    <div class="compteur">
+      <div class="lbl">Avant la réunion des présidents</div>
+      <div class="val" data-compte="{{ site.prochainRdv }}">—</div>
+      <div class="desc">{{ site.prochainRdvLabel }}. Présence de Vooruit incertaine.</div>
+    </div>
+    <figure class="hemi">
+      {{ partis | hemicycle | safe }}
+      <figcaption>Couleurs pleines : majorité Arizona. Sans les 13 sièges de Vooruit, elle tombe à 68 : il n'y a plus de majorité.</figcaption>
+      <ul class="legende">
+        {% for p in partis %}{% if p.camp == "majorite" %}<li><i style="background:{{ p.couleur }}"></i>{{ p.nom }} {{ p.sActuel }}</li>{% endif %}{% endfor %}
+      </ul>
+    </figure>
+  </aside>
+</section>
+
+<hr>
+
+<section class="prose">
+  <p class="surtitre">Ce qui est établi</p>
+  <h2>Un mois de crise, en cinq actes</h2>
+
+  <div class="fait">
+    <span class="etiquette">Faits datés</span>
+    <p><strong>2 novembre.</strong> Après l'échec d'un kern nocturne, Bart De Wever présente la démission de son gouvernement. Le Roi la tient en suspens et consulte les cinq présidents de la majorité.</p>
+    <p><strong>6 novembre.</strong> Philippe refuse la démission après avoir obtenu de chaque parti l'engagement formel de faire des concessions.</p>
+    <p><strong>15-16 novembre.</strong> Quatre partis acceptent le tableau du Premier ministre, Vooruit le refuse. Le Roi prolonge la mission d'une semaine.</p>
+    <p><strong>23 novembre.</strong> Nouveau kern sans accord. De Wever ne redémissionne pas : il fixe lui-même l'échéance au 1er janvier et confie la négociation aux présidents de parti.</p>
+    <p><strong>24-27 novembre.</strong> Les présidents évoquent un effort porté à 13 milliards. Vooruit pose deux conditions publiques (taxe des millionnaires, protection de l'index). Anders se propose comme remplaçant. Rousseau menace de boycotter la réunion de lundi.</p>
+    {{ S(["vrt-fr-roi-suspens","avenir-refus","rtbf-16nov","avenir-1janvier","dh-13md","avenir-conditions","rtbf-anders","libre-mascarade"], sources) }}
+  </div>
+
+  <div class="avis">
+    <span class="etiquette">Notre lecture</span>
+    <p>La crise n'oppose plus cinq partis entre eux mais Vooruit à ses quatre partenaires. Le MR est son adversaire idéologique, le CD&amp;V et Les Engagés sont des pivots mal à l'aise, et De Wever est un arbitre qui a déjà choisi une fois, en cédant au MR sur la TVA.</p>
+    <p>Le Premier ministre s'est enfermé dans un compte à rebours qu'il ne peut plus repousser sans perdre la face. Vooruit ne peut pas rompre sans porter la responsabilité de la chute. Les deux camps ont donc intérêt à un accord, et chacun le veut aux conditions de l'autre… inversées.</p>
+    <p>Selon HLN, l'écart réel porte sur quelques centaines de millions d'euros, sur un effort de plus de dix milliards. Ce n'est plus vraiment un problème de fond. C'est un problème de confiance, d'ego et de calendrier électoral.</p>
+    {{ S(["daardaar-lutte"], sources) }}
+  </div>
+</section>
+
+<section>
+  <h2>Explorer le dossier</h2>
+  <div class="grille">
+    <div class="carte"><h3><a href="/chronologie/">Chronologie</a></h3><p>De l'ouverture de la procédure européenne de déficit à la « mascarade » de lundi, en passant par la répétition générale de 2025.</p></div>
+    <div class="carte"><h3><a href="/acteurs/">Acteurs</a></h3><p>Vingt fiches : positions, atouts, faiblesses et notre regard critique, sans épargner personne.</p></div>
+    <div class="carte"><h3><a href="/relations/">Relations</a></h3><p>La carte des tensions et des alliances, de « belgicain ringard » au « peut-être GLB ».</p></div>
+    <div class="carte"><h3><a href="/coulisses/">Coulisses</a></h3><p>Le mur des petites phrases, l'anatomie d'un kern raté et la guerre des communicants.</p></div>
+    <div class="carte"><h3><a href="/chiffres/">Chiffres</a></h3><p>La surenchère des milliards, la dette, les notes et les sondages.</p></div>
+    <div class="carte"><h3><a href="/scenarios/">Scénarios</a></h3><p>Compromis, coup de poker, plan Anders, chute, élections : ce qui est possible d'ici le 31 décembre.</p></div>
+  </div>
+</section>

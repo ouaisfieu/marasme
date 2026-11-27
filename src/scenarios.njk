@@ -1,0 +1,39 @@
+---
+layout: base.njk
+titre: "Scénarios"
+permalink: /scenarios/
+description: "Compromis, accord à quatre, plan Anders, chute ou élections anticipées. Les scénarios de sortie de la crise belge d'ici le 31 décembre 2026."
+---
+{% from "macros.njk" import sources as S %}
+<p class="surtitre">Scénarios</p>
+<h1>Cinq issues possibles d'ici le 31 décembre</h1>
+<p class="chapo">Les jauges sont des appréciations, pas des probabilités. Les menaces de boycott, les « portes ouvertes » et les ultimatums sont des outils de négociation, pas des décisions définitives.</p>
+
+{% for s in scenarios %}
+<article class="scen" id="{{ s.id }}">
+  <div>
+    <h2>{{ s.titre }}</h2>
+    <p>{{ s.mecanisme }}</p>
+    <dl>
+      <dt>Pour</dt><dd>{{ s.pour }}</dd>
+      <dt>Contre</dt><dd>{{ s.contre }}</dd>
+    </dl>
+    {{ S(s.sources, sources) }}
+  </div>
+  <div>
+    <div class="jauge" aria-label="Plausibilité {{ s.jauge }} sur 3">{% for i in range(0,3) %}<span class="{% if i < s.jauge %}on{% endif %}"></span>{% endfor %}</div>
+    <p class="eti">{{ s.etiquette }}</p>
+  </div>
+</article>
+{% endfor %}
+
+<section class="prose">
+  <h2>Ce qu'il faut surveiller</h2>
+  <p><strong>Lundi 30 novembre, 14 h.</strong> Conner Rousseau sera-t-il présent ? Son absence ne ferait pas tomber le gouvernement automatiquement, mais elle ferait basculer la situation vers les scénarios de rupture.</p>
+  <p><strong>Le contenu de la « taxe des millionnaires ».</strong> Assiette, seuil, rendement, et réponse du MR : c'est le premier indicateur d'un compromis. Une taxe sur les comptes-titres calculée par personne permettrait à chacun de crier victoire.</p>
+  <p><strong>L'index.</strong> Toute formule qui ressemble à un saut d'index est inacceptable pour Vooruit. Seule une réforme négociée par les partenaires sociaux semble pouvoir passer, une piste évaluée à environ 400 millions selon la VRT.</p>
+  <p><strong>Le Comité de monitoring.</strong> Son actualisation, attendue en début de semaine, peut faire grimper encore le montant de l'effort.</p>
+  <p><strong>Le calendrier parlementaire.</strong> Un budget doit être voté avant le 1er janvier. À défaut, des douzièmes provisoires « techniques » sont possibles même en cas d'accord.</p>
+  <p><strong>Le Palais, la Commission, les agences de notation et la rue.</strong> Un nouveau rendez-vous royal, les discussions européennes du printemps 2027, une révision de note et de nouvelles actions syndicales en décembre peuvent chacun changer la donne.</p>
+  {{ S(["avenir-lundi","vrt-index-druppel","dh-13md","bt-ec-talks"], sources) }}
+</section>

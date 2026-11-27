@@ -1,0 +1,274 @@
+[
+ {
+  "date": "2024-06-09",
+  "phase": "Avant-crise",
+  "titre": "Élections fédérales, régionales et européennes",
+  "texte": "La N-VA reste le premier parti, le MR et Les Engagés progressent, le PS et Ecolo reculent. La formation fédérale va durer huit mois.",
+  "sources": [
+   "rapport-a"
+  ]
+ },
+ {
+  "date": "2024-07-26",
+  "phase": "Avant-crise",
+  "titre": "La Belgique sous procédure de déficit excessif",
+  "texte": "Le Conseil de l'UE ouvre une procédure de déficit excessif (PDE). Elle encadre depuis toute la trajectoire budgétaire.",
+  "sources": [
+   "ec-edp"
+  ]
+ },
+ {
+  "date": "2025-02-03",
+  "phase": "Avant-crise",
+  "titre": "Le gouvernement De Wever prête serment",
+  "texte": "N-VA, MR, Les Engagés, Vooruit et CD&V forment l'« Arizona ». Bart De Wever est le premier Premier ministre nationaliste flamand.",
+  "sources": [
+   "rapport-a"
+  ]
+ },
+ {
+  "date": "2025-06-13",
+  "phase": "Avant-crise",
+  "titre": "Fitch dégrade la Belgique à A+",
+  "texte": "L'agence abaisse la note de AA- à A+ en pointant la dégradation structurelle des finances publiques.",
+  "sources": [
+   "hespress-fitch"
+  ]
+ },
+ {
+  "date": "2025-11-05",
+  "phase": "Répétition générale",
+  "titre": "Premier kern explosif",
+  "texte": "Kern écourté et tendu. Selon plusieurs sources, l'annonce d'un déplacement de Bouchez devant des patrons de PME flamands a mis le feu aux poudres. Le MR est désigné comme principal obstacle.",
+  "sources": [
+   "bx1-kern2025"
+  ]
+ },
+ {
+  "date": "2025-11-06",
+  "phase": "Répétition générale",
+  "titre": "Ultimatum… puis 50 jours de plus",
+  "texte": "De Wever renonce à démissionner et obtient 50 jours de plus. L'année 2026 commencera sous douzièmes provisoires. Prévot se dit lassé des « shows » de Bouchez.",
+  "sources": [
+   "bx1-grosfilley",
+   "belga-prevot-shows"
+  ]
+ },
+ {
+  "date": "2025-11-24",
+  "phase": "Répétition générale",
+  "titre": "Accord budgétaire 2026",
+  "texte": "Un accord prévoit un effort de 9,2 milliards d'ici 2029, mêlant économies et recettes. Le répit sera de courte durée.",
+  "sources": [
+   "rapport-a"
+  ]
+ },
+ {
+  "date": "2026-02-12",
+  "phase": "2026",
+  "titre": "Bruxelles a enfin un gouvernement",
+  "texte": "613 jours après le scrutin, sept partis (MR, PS, Les Engagés, Groen, Anders, Vooruit, CD&V) s'accordent sous la conduite du formateur Bouchez. Boris Dilliès prête serment le 14 février.",
+  "sources": [
+   "vrt-fr-dillies"
+  ]
+ },
+ {
+  "date": "2026-02-25",
+  "phase": "2026",
+  "titre": "La N-VA rouvre le dossier TVA",
+  "texte": "Valerie Van Peel remet une réforme générale de la TVA sur la table malgré le veto répété du MR, et rouvre ainsi la discussion qui avait failli faire tomber le gouvernement.",
+  "sources": [
+   "vrt-vanpeel-btw"
+  ]
+ },
+ {
+  "date": "2026-03-10",
+  "phase": "2026",
+  "titre": "Le tract « Wanted » du PTB",
+  "texte": "Le PTB distribue un toutes-boîtes qui présente Prévot et Bouchez en voleurs de pensions. Le ton de la législature est donné.",
+  "sources": [
+   "dh-wanted"
+  ]
+ },
+ {
+  "date": "2026-09-21",
+  "phase": "Conclave",
+  "titre": "Coup de froid dès la première note",
+  "texte": "Le MR et Les Engagés jugent « déséquilibrée » la note de départ de De Wever. Prévot la trouve « indigeste ».",
+  "sources": [
+   "dh-coupdefroid"
+  ]
+ },
+ {
+  "date": "2026-10-09",
+  "phase": "Conclave",
+  "titre": "Manifestation « Pas dans nos poches ! »",
+  "texte": "Entre 30 000 et 50 000 personnes à l'appel de la FGTB, avec le soutien de la CSC.",
+  "sources": [
+   "rapport-a"
+  ]
+ },
+ {
+  "date": "2026-10-10",
+  "phase": "Conclave",
+  "titre": "Prévot vise Bouchez",
+  "texte": "Selon le vice-Premier des Engagés, le principal problème n'est ni De Wever ni la TVA, mais peut-être « GLB ».",
+  "sources": [
+   "bt-glb"
+  ]
+ },
+ {
+  "date": "2026-10-13",
+  "phase": "Conclave",
+  "titre": "Le « State of the Union » annulé",
+  "texte": "Blocage sur la TVA (21 % → 22 %, fusion des taux de 6 % et 12 % en 9 %). De Wever annule sa déclaration de politique générale.",
+  "sources": [
+   "vrt-dejavu"
+  ]
+ },
+ {
+  "date": "2026-10-15",
+  "phase": "Conclave",
+  "titre": "Le MR obtient le retrait de la TVA",
+  "texte": "De Wever abandonne la réforme de la TVA, principal grief du MR. Vooruit en tire la leçon : une ligne rouge tenue publiquement finit par payer.",
+  "sources": [
+   "vrt-fr-tva",
+   "vrt-kantel"
+  ]
+ },
+ {
+  "date": "2026-10-23",
+  "phase": "Conclave",
+  "titre": "« Frank Vandenbroucke fait son Bouchez »",
+  "texte": "Nouvel échec du kern. Pour une source de la majorité, quatre partis voulaient aboutir et un seul ne le voulait pas : Vooruit.",
+  "sources": [
+   "dh-fait-son-bouchez",
+   "vrt-fr-blocage-oct"
+  ]
+ },
+ {
+  "date": "2026-11-02",
+  "phase": "Crise ouverte",
+  "titre": "De Wever présente sa démission",
+  "texte": "Après un kern nocturne infructueux, le Premier ministre se rend au Palais. Le Roi tient sa décision en suspens et consulte les cinq présidents.",
+  "sources": [
+   "vrt-overzicht",
+   "vrt-fr-roi-suspens"
+  ]
+ },
+ {
+  "date": "2026-11-03",
+  "phase": "Crise ouverte",
+  "titre": "Le patronat sonne la charge",
+  "texte": "Huit fédérations patronales somment le gouvernement de « fixer un cap » et rejettent toute hausse d'impôt sur les entreprises.",
+  "sources": [
+   "avenir-patrons"
+  ]
+ },
+ {
+  "date": "2026-11-06",
+  "phase": "Crise ouverte",
+  "titre": "Le Roi refuse la démission",
+  "texte": "Après avoir obtenu de chaque parti l'« engagement formel » de faire des concessions, Philippe renvoie De Wever à la table, avec un rapport fixé au 16 novembre.",
+  "sources": [
+   "avenir-refus"
+  ]
+ },
+ {
+  "date": "2026-11-15",
+  "phase": "Crise ouverte",
+  "titre": "Quatre contre un",
+  "texte": "N-VA, MR, Les Engagés et CD&V acceptent le tableau du Premier ministre. Vooruit le refuse.",
+  "sources": [
+   "rapport-a",
+   "rapport-b"
+  ]
+ },
+ {
+  "date": "2026-11-16",
+  "phase": "Crise ouverte",
+  "titre": "« Belgicain ringard »",
+  "texte": "À la VRT, Vandenbroucke attaque Bouchez, qui pèse selon lui bien plus que lui dans les arbitrages de De Wever. Le Roi prolonge la mission jusqu'au 23 novembre.",
+  "sources": [
+   "21news-ringard",
+   "vrt-en-stuffy",
+   "rtbf-16nov"
+  ]
+ },
+ {
+  "date": "2026-11-23",
+  "phase": "Crise ouverte",
+  "titre": "Kern raté, ultimatum au 31 décembre",
+  "texte": "Clarinval accuse Vooruit, d'autres participants jugent Vandenbroucke « insupportable ». Reçu au Palais, De Wever annonce que, sans accord avant les douzièmes provisoires, le gouvernement ne pourra plus gouverner. Il confie la suite aux présidents de parti. Le même jour, une manifestation nationale paralyse l'aéroport.",
+  "sources": [
+   "vrt-kern23",
+   "avenir-1janvier",
+   "rtbf-31dec",
+   "rtbf-manif23"
+  ]
+ },
+ {
+  "date": "2026-11-24",
+  "phase": "Crise ouverte",
+  "titre": "13 milliards… selon Mahdi",
+  "texte": "Après trois heures de réunion, Sammy Mahdi annonce un effort élargi à 13 milliards. Les Engagés plaident pour 14. Rousseau tempère aussitôt. Le même jour, la Commission fixe des discussions sur la dette au printemps 2027.",
+  "sources": [
+   "dh-13md",
+   "bx1-mahdi13",
+   "bt-ec-talks"
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "phase": "Crise ouverte",
+  "titre": "Les deux conditions de Vooruit",
+  "texte": "Conférence de presse sans questions : taxe des millionnaires et protection de l'index, sinon les autres « chercheront une autre majorité ». Anders se dit « partant ». De Wever, en commission : fuir vers les élections « ne peut être une option ».",
+  "sources": [
+   "avenir-conditions",
+   "vrt-ultimatum-vooruit",
+   "rtbf-anders",
+   "avenir-echapper"
+  ]
+ },
+ {
+  "date": "2026-11-26",
+  "phase": "Crise ouverte",
+  "titre": "Rendez-vous lundi 14 h",
+  "texte": "De Wever convoque les présidents pour le 30 novembre. Vooruit : « Sinon, non. » Le Comité de monitoring doit actualiser la situation budgétaire.",
+  "sources": [
+   "avenir-lundi",
+   "businessam-11md"
+  ]
+ },
+ {
+  "date": "2026-11-27",
+  "phase": "Crise ouverte",
+  "titre": "« Mascarade » et sondage éclair",
+  "texte": "À Mortsel, Rousseau dit qu'il ne participera pas à la « mascarade » de lundi sans garanties. Sondage HLN/VTM : le Vlaams Belang à 28,5 % en Flandre, et 90 % des répondants disent en avoir assez des disputes.",
+  "sources": [
+   "libre-mascarade",
+   "21news-boycott",
+   "libre-sondage"
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "phase": "À venir",
+  "titre": "Réunion des présidents (14 h)",
+  "texte": "Rousseau viendra-t-il ? Son absence ne ferait pas automatiquement tomber le gouvernement, mais elle ouvrirait la voie aux scénarios de rupture.",
+  "sources": [
+   "avenir-lundi"
+  ],
+  "futur": true
+ },
+ {
+  "date": "2026-12-31",
+  "phase": "À venir",
+  "titre": "Échéance fixée par De Wever",
+  "texte": "Sans accord, les douzièmes provisoires s'appliquent au 1er janvier 2027 et, selon le Premier ministre lui-même, son gouvernement cesse de facto d'exister.",
+  "sources": [
+   "avenir-1janvier"
+  ],
+  "futur": true
+ }
+]

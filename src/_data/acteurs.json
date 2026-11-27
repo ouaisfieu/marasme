@@ -1,0 +1,316 @@
+[
+ {
+  "id": "de-wever",
+  "nom": "Bart De Wever",
+  "parti": "nva",
+  "groupe": "majorite",
+  "role": "Premier ministre",
+  "position": "Veut un assainissement d'au moins 10 milliards d'ici 2029. Il reconnaît maintenant qu'il faudra « quelques milliards » de plus, et parle d'environ 20 milliards à plus long terme. Il refuse les douzièmes provisoires et a fixé lui-même la fin de son gouvernement au 1er janvier 2027 sans accord.",
+  "atout": "Chef du premier parti flamand. Tout le monde craint le chaos qui suivrait sa chute.",
+  "faiblesse": "Ses échéances perdent de leur force à chaque report : 13 octobre, 2, 6, 16 et 23 novembre, puis 31 décembre. La N-VA s'érode dans les sondages.",
+  "critique": "Il a cédé au MR sur la TVA à la mi-octobre, puis s'étonne que Vooruit veuille la même chose. Le politologue Dave Sinardet lui reproche de rester enfermé dans sa propre méthode. À force d'ultimatums, il a usé l'arme de l'ultimatum.",
+  "sources": [
+   "avenir-1janvier",
+   "avenir-10md",
+   "vrt-dejavu",
+   "vrt-fr-tva"
+  ]
+ },
+ {
+  "id": "van-peel",
+  "nom": "Valerie Van Peel",
+  "parti": "nva",
+  "groupe": "majorite",
+  "role": "Présidente de la N-VA (depuis avril 2025)",
+  "position": "Elle tient le discours de l'urgence auprès de l'opinion flamande : le pays serait « au bord du gouffre ». Elle met publiquement en doute la volonté de Vooruit d'aboutir.",
+  "atout": "Partage les rôles avec De Wever. Lui joue l'homme d'État, elle mène le combat dans les médias.",
+  "faiblesse": "En février 2026, elle a remis sur la table la réforme de la TVA malgré le veto répété du MR. Ce dossier a fini par tomber en octobre.",
+  "critique": "Elle reproche aux autres leurs vetos et leurs tabous alors qu'elle a elle-même rouvert un front contre le MR. Le ton martial convient mieux à une campagne électorale qu'à un compromis.",
+  "sources": [
+   "vrt-vanpeel-wil",
+   "vrt-vanpeel-btw",
+   "vrt-vanpeel-elue"
+  ]
+ },
+ {
+  "id": "jambon",
+  "nom": "Jan Jambon",
+  "parti": "nva",
+  "groupe": "majorite",
+  "role": "Vice-Premier, ministre des Finances",
+  "position": "Il invoque, avec Vincent Van Peteghem, la surveillance des marchés financiers : la situation serait « très précaire ».",
+  "atout": "Joue le rôle du comptable sérieux du kern.",
+  "faiblesse": "Il a été mis à l'écart du jeu, comme les autres vice-Premiers, quand la négociation est passée aux présidents de parti le 23 novembre.",
+  "critique": "Agiter la peur des marchés pour discipliner ses partenaires a ses limites : l'argument vaut pour tout le monde, y compris pour la N-VA.",
+  "sources": [
+   "vrt-anders"
+  ]
+ },
+ {
+  "id": "bouchez",
+  "nom": "Georges-Louis Bouchez",
+  "parti": "mr",
+  "groupe": "majorite",
+  "role": "Président du MR",
+  "position": "Aucune nouvelle taxe. Il a obtenu en octobre le retrait de la réforme de la TVA. Il juge la « taxe des millionnaires » trop floue, refuse une chute qu'il dit « dramatique » et n'exclut pas de gouverner avec Anders.",
+  "atout": "C'est le seul à avoir déjà gagné une manche : la TVA. Il pèse sur De Wever, Vooruit le dit lui-même.",
+  "faiblesse": "Le MR recule nettement en Wallonie et à Bruxelles (19,1 % en Wallonie selon le baromètre Dedicated de novembre). Ses partenaires le désignent régulièrement comme le problème.",
+  "critique": "Il exige que les autres précisent ce qu'est une taxe des millionnaires, mais n'a pas expliqué comment trouver 13 milliards sans recettes nouvelles. Maxime Prévot a résumé en octobre ce que beaucoup pensaient : le problème, c'est peut-être lui.",
+  "sources": [
+   "vrt-anders",
+   "bt-glb",
+   "dh-sondage-dedicated",
+   "21news-ringard"
+  ]
+ },
+ {
+  "id": "clarinval",
+  "nom": "David Clarinval",
+  "parti": "mr",
+  "groupe": "majorite",
+  "role": "Vice-Premier (MR)",
+  "position": "Il a annoncé l'échec du kern du 23 novembre et en a rejeté la faute sur Vooruit. Selon lui, Frank Vandenbroucke avait exigé des excuses, ce qu'il a jugé « assez délirant ».",
+  "atout": "Porte-voix fidèle de la ligne Bouchez au sein du gouvernement.",
+  "faiblesse": "Il a peu d'autonomie : le vrai pouvoir du MR se trouve au siège du parti, pas au 16 rue de la Loi.",
+  "critique": "Commenter l'échec d'un kern par une attaque personnelle contre un collègue, c'est faire de la négociation un spectacle.",
+  "sources": [
+   "vrt-kern23"
+  ]
+ },
+ {
+  "id": "verougstraete",
+  "nom": "Yvan Verougstraete",
+  "parti": "le",
+  "groupe": "majorite",
+  "role": "Président des Engagés",
+  "position": "Il défend un effort élargi à 14 milliards pour que chaque parti y trouve sa place. Il est hostile à une majorité avec Anders.",
+  "atout": "C'est le parti pivot côté francophone : sans lui, aucune majorité de rechange.",
+  "faiblesse": "Il gouverne avec le MR en Wallonie et à la Fédération Wallonie-Bruxelles et ne peut pas rompre avec lui.",
+  "critique": "Élargir l'enveloppe pour sortir de l'impasse revient à repousser le problème. Plus l'effort grossit, plus la question de sa répartition s'aiguise.",
+  "sources": [
+   "dh-13md",
+   "rtbf-scenarios"
+  ]
+ },
+ {
+  "id": "prevot",
+  "nom": "Maxime Prévot",
+  "parti": "le",
+  "groupe": "majorite",
+  "role": "Vice-Premier, ministre des Affaires étrangères",
+  "position": "Il appelle Vooruit à revenir à la table et assure qu'aucun parti n'a refusé de discuter de ses demandes. Il a démenti par un « FAKENEWS » toute préparation d'un saut d'index.",
+  "atout": "Il ose nommer les blocages. En octobre, il a désigné publiquement Bouchez comme le problème principal.",
+  "faiblesse": "Vandenbroucke a affirmé à la télévision que Prévot était acquis à un saut d'index supplémentaire, ce qui a abîmé son image.",
+  "critique": "Il a qualifié d'« indigeste » la première note du Premier ministre en septembre, puis s'est posé en médiateur. Il hésite entre les deux rôles.",
+  "sources": [
+   "bt-glb",
+   "vrt-kern23",
+   "dh-coupdefroid",
+   "libre-mascarade"
+  ]
+ },
+ {
+  "id": "rousseau",
+  "nom": "Conner Rousseau",
+  "parti": "vooruit",
+  "groupe": "majorite",
+  "role": "Président de Vooruit",
+  "position": "Il pose deux conditions : une contribution des millionnaires et la protection de l'index (sauf accord des partenaires sociaux). Sans garanties, il ne viendra pas à la réunion de lundi, qu'il qualifie de « mascarade ».",
+  "atout": "Il fige le récit : selon Jean Faniel (CRISP), il a habilement inversé le rapport de force. Ses 13 sièges sont indispensables.",
+  "faiblesse": "Vooruit ne progresse pas dans les sondages (13,2 %). Le slogan « les riches doivent payer » est d'abord celui du PVDA.",
+  "critique": "Une conférence de presse sans questions, des conditions à prendre ou à laisser, une réunion traitée de mascarade : la méthode ressemble à un ultimatum médiatique. Vooruit a pourtant voté auparavant un saut d'index partiel et des économies sur la santé.",
+  "sources": [
+   "libre-mascarade",
+   "avenir-conditions",
+   "avenir-faniel",
+   "libre-sondage",
+   "daardaar-lutte"
+  ]
+ },
+ {
+  "id": "vandenbroucke",
+  "nom": "Frank Vandenbroucke",
+  "parti": "vooruit",
+  "groupe": "majorite",
+  "role": "Vice-Premier, ministre de la Santé",
+  "position": "Il refuse ce qu'il considère comme un saut d'index déguisé et accuse De Wever d'avoir posé une proposition non négociable.",
+  "atout": "Il connaît les dossiers mieux que personne autour de la table, en particulier les pensions et la santé.",
+  "faiblesse": "Il est isolé au kern. Des collègues le jugent « insupportable » et, selon Belga, le passage aux présidents de parti visait aussi à le contourner.",
+  "critique": "En traitant Bouchez de « belgicain ringard » à la télévision, il a transformé un désaccord de fond en querelle personnelle et communautaire.",
+  "sources": [
+   "21news-ringard",
+   "vrt-kern23",
+   "vrt-en-stuffy"
+  ]
+ },
+ {
+  "id": "mahdi",
+  "nom": "Sammy Mahdi",
+  "parti": "cdv",
+  "groupe": "majorite",
+  "role": "Président du CD&V",
+  "position": "Il a annoncé le 24 novembre un accord des présidents sur un effort porté à 13 milliards. Il juge « totalement impraticable » une majorité de 76 sièges avec Anders.",
+  "atout": "C'est le pivot flamand. Il partage en partie la demande de Vooruit sur l'effort des « épaules les plus larges ».",
+  "faiblesse": "Son annonce des 13 milliards a été aussitôt relativisée par Rousseau, et une section locale de Vooruit a réclamé sa démission.",
+  "critique": "Il reproche à Vooruit de négocier par conférence de presse, mais c'est lui qui a annoncé un accord que tous n'avaient pas validé.",
+  "sources": [
+   "bx1-mahdi13",
+   "rtbf-scenarios",
+   "daardaar-lutte"
+  ]
+ },
+ {
+  "id": "van-peteghem",
+  "nom": "Vincent Van Peteghem",
+  "parti": "cdv",
+  "groupe": "majorite",
+  "role": "Vice-Premier, ministre du Budget",
+  "position": "Il tient les tableaux et met en garde contre la réaction des marchés en cas de chute.",
+  "atout": "C'est lui qui prépare les douzièmes provisoires : il sait mieux que quiconque ce qu'ils coûtent.",
+  "faiblesse": "Le ministre du Budget n'a pas la main sur le budget : les arbitrages se font entre présidents de parti.",
+  "critique": "Le gardien des chiffres en est réduit à gérer l'attente.",
+  "sources": [
+   "vrt-anders"
+  ]
+ },
+ {
+  "id": "de-gucht",
+  "nom": "Frédéric De Gucht",
+  "parti": "anders",
+  "groupe": "opposition",
+  "role": "Président d'Anders",
+  "position": "« Je suis partant » pour remplacer Vooruit, mais sans chèque en blanc : il veut un effort de 16 milliards et une réforme de l'indexation des salaires.",
+  "atout": "Le scénario de rechange n'existe que grâce à lui, et il sert à faire pression sur Vooruit.",
+  "faiblesse": "Une majorité avec Anders tiendrait à 76 sièges sur 150, avec la voix d'un indépendant. Le CD&V et Les Engagés n'en veulent pas.",
+  "critique": "Il propose ses services à une coalition que deux de ses membres refusent. C'est surtout un coup de communication.",
+  "sources": [
+   "rtbf-anders",
+   "businessam-anders",
+   "rtbf-scenarios"
+  ]
+ },
+ {
+  "id": "magnette",
+  "nom": "Paul Magnette",
+  "parti": "ps",
+  "groupe": "opposition",
+  "role": "Président du PS",
+  "position": "Il soutient les lignes rouges de Vooruit : il faut faire contribuer les multinationales et les plus riches. Le PS se dit prêt à des élections sans les rechercher.",
+  "atout": "Le PS est de nouveau en tête en Wallonie (27,1 % selon Dedicated).",
+  "faiblesse": "Le parti se reconstruit encore après sa défaite de 2024, et un scrutin anticipé arriverait trop tôt.",
+  "critique": "Il soutient Vooruit de l'extérieur, sans en payer le prix. Sa rivalité ancienne avec Bouchez entretient le climat Nord-Sud.",
+  "sources": [
+   "vrt-anders",
+   "bt-magnette-ready",
+   "dh-sondage-dedicated"
+  ]
+ },
+ {
+  "id": "hedebouw",
+  "nom": "Raoul Hedebouw",
+  "parti": "ptb",
+  "groupe": "opposition",
+  "role": "Président du PTB-PVDA",
+  "position": "Il dénonce l'« hypocrisie » de Vooruit, coresponsable selon lui des réformes sociales, et défend sa propre taxe des millionnaires (8 milliards visés). « S'il y a des élections, on est prêts. »",
+  "atout": "Il profite de la crise des deux côtés de la frontière linguistique (22,4 % à Bruxelles).",
+  "faiblesse": "Il ne cherche aucune alliance de gouvernement et reste cantonné à la protestation.",
+  "critique": "En mars 2026, son tract « Wanted » présentait Prévot et Bouchez en criminels. Plusieurs responsables l'ont jugé du niveau zéro du débat.",
+  "sources": [
+   "vrt-anders",
+   "dh-wanted",
+   "dh-sondage-dedicated"
+  ]
+ },
+ {
+  "id": "van-grieken",
+  "nom": "Tom Van Grieken",
+  "parti": "vb",
+  "groupe": "opposition",
+  "role": "Président du Vlaams Belang",
+  "position": "Il réclame des élections anticipées et dénonce une « crise budgétaire historique ».",
+  "atout": "Il est le grand gagnant des sondages : 28,5 % en Flandre dans le sondage éclair HLN/VTM.",
+  "faiblesse": "Le cordon sanitaire tient : il ne pèse sur la crise que par la peur qu'il inspire aux autres.",
+  "critique": "Il profite de la crise sans avoir à proposer de budget. C'est le privilège de l'opposition.",
+  "sources": [
+   "libre-sondage"
+  ]
+ },
+ {
+  "id": "de-smet",
+  "nom": "François De Smet",
+  "parti": "defi",
+  "groupe": "opposition",
+  "role": "Député DéFI",
+  "position": "Il estime qu'« il manque des adultes dans la pièce » et se demande si Vooruit siège encore vraiment au gouvernement.",
+  "atout": "Son regard extérieur ne coûte rien et vise juste.",
+  "faiblesse": "Il est seul élu de son parti à la Chambre.",
+  "critique": "Sa formule fait mouche, mais elle s'applique aussi à toute une génération de présidents de parti.",
+  "sources": [
+   "bx1-defi"
+  ]
+ },
+ {
+  "id": "roi",
+  "nom": "Le roi Philippe",
+  "parti": null,
+  "groupe": "institution",
+  "role": "Chef de l'État",
+  "position": "Il a tenu la démission en suspens le 2 novembre, consulté les présidents, puis l'a refusée le 6 novembre en exigeant de chacun l'engagement de faire des concessions. Depuis, il reçoit le Premier ministre chaque semaine.",
+  "atout": "Il arbitre discrètement et sait se rendre indispensable : il refuse le vide.",
+  "faiblesse": "Il n'a aucun pouvoir sur le fond. Il ne peut qu'obliger les partis à se reparler.",
+  "critique": "Le Palais demande aux partis de négocier discrètement et dans le respect mutuel. Les présidents de parti font exactement l'inverse, en public.",
+  "sources": [
+   "vrt-fr-roi-suspens",
+   "avenir-refus",
+   "vrt-kern23"
+  ]
+ },
+ {
+  "id": "syndicats",
+  "nom": "Front commun syndical",
+  "parti": null,
+  "groupe": "social",
+  "role": "CSC/ACV, FGTB/ABVV, Synova (ex-CGSLB)",
+  "position": "Ils défendent l'index, le pouvoir d'achat et une « fiscalité juste ». Le 23 novembre, la 11e action en front commun a réuni environ 50 000 personnes selon la police et 70 000 selon les organisateurs.",
+  "atout": "Une mobilisation croissante, et une influence directe sur Vooruit et, via l'ACV, sur le CD&V.",
+  "faiblesse": "La concertation sociale est contournée. Le gouvernement négocie avec la rue sans jamais la recevoir.",
+  "critique": "La FGTB dit ne pas craindre les urnes. Les sondages suggèrent pourtant qu'une élection profiterait d'abord au Vlaams Belang.",
+  "sources": [
+   "rtbf-manif23",
+   "fgtb-23nov"
+  ]
+ },
+ {
+  "id": "patronat",
+  "nom": "Organisations patronales",
+  "parti": null,
+  "groupe": "social",
+  "role": "FEB/VBO, Voka, Unizo, UWE, UCM…",
+  "position": "Le 3 novembre, huit fédérations ont sommé le gouvernement de « fixer un cap » et ont refusé toute hausse d'impôts sur les entreprises. Elles proposent un plan de croissance en dix mesures, dont une réforme de l'indexation.",
+  "atout": "Elles relaient le discours des marchés et ont des relais au MR, à la N-VA et à Anders.",
+  "faiblesse": "Leur réforme de l'index est précisément la ligne rouge de Vooruit.",
+  "critique": "Voka et Unizo ont lancé une « contre-mobilisation » numérique face aux syndicats : la polarisation gagne aussi les partenaires sociaux.",
+  "sources": [
+   "avenir-patrons",
+   "vbo-groeiplan",
+   "voka-actie"
+  ]
+ },
+ {
+  "id": "ue-marches",
+  "nom": "UE, BNB et agences de notation",
+  "parti": null,
+  "groupe": "institution",
+  "role": "Commission européenne, Banque nationale, Fitch, Moody's",
+  "position": "La Belgique est sous procédure de déficit excessif depuis 2024. La Commission prévoit un déficit de 5,2 % en 2026 et 5,7 % en 2028 à politique inchangée, et a fixé de nouvelles discussions au printemps 2027. La BNB réclamait 11 milliards d'assainissement.",
+  "atout": "Le chiffre fait autorité : personne ne conteste la trajectoire.",
+  "faiblesse": "Aucun levier politique direct, sauf la menace d'une hausse des taux.",
+  "critique": "C'est le partenaire invisible de la coalition, invoqué par chacun pour faire plier les autres.",
+  "sources": [
+   "ec-forecast",
+   "ec-edp",
+   "bt-ec-talks",
+   "21news-bnb"
+  ]
+ }
+]

@@ -1,0 +1,15 @@
+---
+layout: base.njk
+titre: "Glossaire"
+permalink: /glossaire/
+description: "Kern, douzièmes provisoires, particratie, saut d'index… le vocabulaire de la crise belge expliqué."
+---
+<p class="surtitre">Glossaire</p>
+<h1>Le belge politique, en clair</h1>
+<p class="chapo">Kern, douzièmes, particratie : petit lexique pour suivre un feuilleton où chaque mot cache un rapport de force.</p>
+<dl class="glossaire">
+{% for g in glossaire %}
+  <dt id="{{ g.terme | slugify }}">{{ g.terme }}</dt>
+  <dd>{{ g.def }}</dd>
+{% endfor %}
+</dl>

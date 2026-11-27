@@ -1,0 +1,27 @@
+---
+layout: base.njk
+titre: "Chronologie"
+permalink: /chronologie/
+description: "Chronologie sourcée de la crise budgétaire belge, de 2024 au 31 décembre 2026."
+---
+{% from "macros.njk" import sources as S %}
+<p class="surtitre">Chronologie</p>
+<h1>Comment on en est arrivé là</h1>
+<p class="chapo">La crise de novembre 2026 rejoue presque à l'identique celle de novembre 2025. Le politologue Dave Sinardet parle d'un « gigantesque déjà-vu ». Les points rouges marquent les moments de bascule, les pointillés les échéances à venir.</p>
+{{ S(["vrt-dejavu"], sources) }}
+
+{% set cles = ["2025-11-06","2026-10-15","2026-11-02","2026-11-06","2026-11-23","2026-11-25","2026-11-27"] %}
+{% set phaseCourante = "" %}
+<ol class="chrono">
+{% for e in chrono %}
+  {% if e.phase != phaseCourante %}{% set phaseCourante = e.phase %}</ol><p class="phase">{{ e.phase }}</p><ol class="chrono">{% endif %}
+  <li class="{% if e.date in cles %}cle{% endif %}{% if e.futur %} futur{% endif %}">
+    <time datetime="{{ e.date }}">{{ e.date | dateFr }}</time>
+    <div>
+      <h3>{{ e.titre }}</h3>
+      <p>{{ e.texte }}</p>
+      {{ S(e.sources, sources) }}
+    </div>
+  </li>
+{% endfor %}
+</ol>

@@ -1,0 +1,40 @@
+---
+layout: base.njk
+titre: "Acteurs"
+permalink: /acteurs/
+description: "Qui veut quoi dans la crise belge ? Positions, atouts, faiblesses et regard critique sur chaque acteur."
+---
+{% from "macros.njk" import puce %}
+<p class="surtitre">Acteurs</p>
+<h1>Qui tient quoi, qui bloque qui</h1>
+<p class="chapo">Positions établies, atouts, faiblesses, et un regard critique qui ne ménage personne. Les fiches distinguent ce qui est rapporté par la presse de ce qui relève de notre analyse.</p>
+
+{% set groupes = [
+  ["majorite", "La majorité Arizona", "81 sièges sur 150 selon la plupart des décomptes"],
+  ["opposition", "L'opposition", "Ceux qui attendent la chute, ou qui proposent leurs services"],
+  ["social", "Les partenaires sociaux", "La rue contre le patronat, et la concertation contournée"],
+  ["institution", "Institutions et contraintes extérieures", "Le Palais, Bruxelles-Europe et les marchés"]
+] %}
+{% for g in groupes %}
+<h2>{{ g[1] }}</h2>
+<p class="petit">{{ g[2] }}</p>
+<div class="grille">
+  {% for a in acteurs %}{% if a.groupe == g[0] %}
+  <article class="carte">
+    <p class="role">{% if a.parti %}{{ puce(a.parti, partis) }} {% endif %}{{ a.role }}</p>
+    <h3><a href="/acteurs/{{ a.id }}/">{{ a.nom }}</a></h3>
+    <p>{{ a.position | truncate(170) }}</p>
+  </article>
+  {% endif %}{% endfor %}
+</div>
+{% endfor %}
+
+<h2>Les partis à la Chambre</h2>
+<table class="tableau">
+  <thead><tr><th>Parti</th><th>Camp</th><th>Sièges 2024</th><th>Aujourd'hui</th></tr></thead>
+  <tbody>
+  {% for p in partis %}
+  <tr><td>{{ puce(p.slug, partis) }} <span class="petit">{{ p.note }}</span></td><td>{% if p.camp == "majorite" %}Majorité{% else %}Opposition{% endif %}</td><td>{{ p.s2024 }}</td><td><strong>{{ p.sActuel }}</strong></td></tr>
+  {% endfor %}
+  </tbody>
+</table>

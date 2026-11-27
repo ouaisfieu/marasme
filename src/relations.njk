@@ -1,0 +1,70 @@
+---
+layout: base.njk
+titre: "Relations"
+permalink: /relations/
+description: "Carte interactive des tensions et alliances entre les acteurs de la crise politique belge, et analyse critique de leurs relations."
+scripts: ["/assets/graphe.js"]
+---
+{% from "macros.njk" import sources as S %}
+<p class="surtitre">Relations</p>
+<h1>Qui se déteste, qui s'arrange</h1>
+<p class="chapo">Chaque trait correspond à une relation documentée dans la presse. Cliquez sur un acteur pour isoler ses liens. À gauche les Flamands, à droite les francophones, en haut le pouvoir, en bas l'opposition.</p>
+
+<ul class="cles" aria-label="Légende">
+  <li><svg width="28" height="8"><line x1="0" y1="4" x2="28" y2="4" stroke="#c8102e" stroke-width="4"/></svg>Tension</li>
+  <li><svg width="28" height="8"><line x1="0" y1="4" x2="28" y2="4" stroke="#2f7d4f" stroke-width="4"/></svg>Alliance</li>
+  <li><svg width="28" height="8"><line x1="0" y1="4" x2="28" y2="4" stroke="#f2c230" stroke-width="4" stroke-dasharray="7 5"/></svg>Ambigu</li>
+  <li><svg width="28" height="8"><line x1="0" y1="4" x2="28" y2="4" stroke="#2b5c8a" stroke-width="4" stroke-dasharray="2 6" stroke-linecap="round"/></svg>Pression</li>
+  <li>Épaisseur = intensité</li>
+</ul>
+
+<div class="graphe-box">
+  <svg id="graphe" viewBox="0 0 1000 700" role="img" aria-labelledby="graphe-titre">
+    <title id="graphe-titre">Carte des relations entre acteurs de la crise</title>
+  </svg>
+</div>
+<div class="panneau" id="panneau" aria-live="polite">
+  <p class="petit">Sélectionnez un acteur ou un lien. La liste complète, lisible sans JavaScript, se trouve plus bas.</p>
+</div>
+
+<script id="donnees-graphe" type="application/json">{"acteurs": {{ acteurs | json | safe }}, "relations": {{ relations | json | safe }}, "partis": {{ partis | json | safe }}}</script>
+
+<section class="prose">
+  <h2>Analyse : six lignes de fracture</h2>
+
+  <h3>1. Gauche contre droite, dans la même coalition</h3>
+  <p>Sur l'effort des « épaules les plus larges », Vooruit, Les Engagés et le CD&amp;V sont plutôt d'accord. La N-VA et le MR sont en face. Le journaliste Bart Verhulst (VRT) y voit une opposition gauche-droite classique. L'Arizona a été construite sur un programme socio-économique de centre-droit, avec un seul partenaire social-démocrate chargé d'en garantir l'équité. Certains parlent d'un défaut de fabrication. Sammy Mahdi répond qu'une divergence idéologique n'interdit pas le compromis.</p>
+  {{ S(["vrt-overzicht","vrt-anders"], sources) }}
+
+  <h3>2. Le précédent de la TVA</h3>
+  <p>À la mi-octobre, De Wever a retiré la réforme de la TVA pour débloquer le MR. Il a ainsi créé un précédent : une ligne rouge publique, tenue jusqu'au bout, finit par payer. Vooruit en a tiré la conclusion évidente. L'ancien vice-Premier socialiste Johan Vande Lanotte demande au Premier ministre de respecter l'exigence de Vooruit sur l'index comme il a respecté celle du MR sur la TVA. Le piège est complet : s'il cède, De Wever valide la négociation par ultimatum ; s'il refuse, il paraît partial.</p>
+  {{ S(["vrt-fr-tva","vrt-kantel","vrt-anders"], sources) }}
+
+  <h3>3. Vooruit contre MR : le vrai front</h3>
+  <p>Bouchez a obtenu une victoire nette avec la TVA et ne peut plus accepter un impôt nouveau sans se renier, alors que son parti recule en Wallonie et à Bruxelles. Rousseau joue, selon Jean Faniel (CRISP), une partition de « responsabilité et pré-campagne ». Il reste au gouvernement, rejette sur les autres la responsabilité d'une éventuelle rupture et se positionne à gauche face au PVDA et aux syndicats.</p>
+  <p>D'autres lectures existent. Stefaan Walgrave et Ivan De Vadder estiment qu'on ne négocie pas en public avec des conditions à prendre ou à laisser. Wouter Verschelden juge que Vooruit joue sur le terrain de l'adversaire, puisque « les riches doivent payer » est d'abord un slogan du PVDA. Les deux lectures se concilient : le coup est tactiquement habile et stratégiquement risqué. Vooruit plafonne à 13,2 % en Flandre pendant que le Vlaams Belang et le PVDA progressent.</p>
+  {{ S(["rtbf-faniel","vrt-anders","libre-sondage"], sources) }}
+
+  <h3>4. Les pivots qui n'aiment ni la chute ni le plan B</h3>
+  <p>Le CD&amp;V et Les Engagés partagent une partie du diagnostic de Vooruit mais ont choisi la loyauté envers le Premier ministre. Leur intérêt est d'éviter à la fois la chute, dont ils ne tireraient aucun bénéfice électoral, et la formule de rechange avec Anders, qui ferait d'eux l'aile gauche d'une coalition plus à droite. Ils sont les médiateurs naturels de la sortie de crise. Ils ont aussi leurs propres rancunes : Prévot a désigné Bouchez comme le problème, et Mahdi reproche à Vooruit sa méthode.</p>
+  {{ S(["rtbf-scenarios","bt-glb"], sources) }}
+
+  <h3>5. Le retour de la particratie</h3>
+  <p>Le 23 novembre, De Wever a écarté ses vice-Premiers pour négocier directement avec les présidents de parti. Selon une source citée par Belga, il visait aussi à contourner Frank Vandenbroucke. Le résultat est un aveu : ceux qui décident ne siègent pas au gouvernement. Et le format a vite montré ses limites. En trois jours, il a produit une annonce contestée (13 milliards), une conférence de presse sans questions et une menace de boycott.</p>
+  {{ S(["rapport-b","bx1-quintin","libre-mascarade"], sources) }}
+
+  <h3>6. Le Nord, le Sud et les urnes</h3>
+  <p>La crise est d'abord socio-économique, mais elle a une dimension Nord-Sud : l'axe PS-Vooruit se resserre, la droite se partage entre la N-VA au nord et le MR au sud. Les sondages divergent fortement : le Vlaams Belang est en tête en Flandre, le PS et le PTB en Wallonie et à Bruxelles. Une élection anticipée produirait des majorités régionales encore plus éloignées, et la N-VA, le MR et Les Engagés s'en servent comme argument pour écarter les urnes.</p>
+  {{ S(["libre-sondage","dh-sondage-dedicated"], sources) }}
+</section>
+
+<h2>Toutes les relations documentées</h2>
+<ul class="liste-rel">
+{% for r in relations %}
+  {% set A = acteurs | findBy("id", r.a) %}{% set B = acteurs | findBy("id", r.b) %}
+  <li><span class="type {{ r.type }}">{{ r.type }}</span> <strong><a href="/acteurs/{{ r.a }}/">{{ A.nom }}</a> ↔ <a href="/acteurs/{{ r.b }}/">{{ B.nom }}</a></strong> · {{ r.label }} <span class="force" aria-label="intensité {{ r.force }} sur 3">{% for i in range(0, r.force) %}●{% endfor %}</span>
+    <br>{{ r.detail }}
+    {{ S(r.sources, sources) }}
+  </li>
+{% endfor %}
+</ul>

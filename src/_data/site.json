@@ -1,0 +1,22 @@
+{
+  "titre": "Marasme",
+  "sousTitre": "Chronique sourcée d'une crise belge",
+  "description": "Où en est la crise politique belge ? État des lieux, chronologie, acteurs, coulisses et scénarios de la crise budgétaire de la coalition Arizona (novembre 2026). Chaque fait est relié à sa source.",
+  "miseAJour": "2026-11-27",
+  "miseAJourHeure": "21h30",
+  "echeance": "2026-12-31T23:59:59+01:00",
+  "prochainRdv": "2026-11-30T14:00:00+01:00",
+  "prochainRdvLabel": "Réunion des cinq présidents de parti chez le Premier ministre",
+  "depot": "https://github.com/ouaisfieu/marasme",
+  "nav": [
+    { "url": "/", "label": "État des lieux" },
+    { "url": "/chronologie/", "label": "Chronologie" },
+    { "url": "/acteurs/", "label": "Acteurs" },
+    { "url": "/relations/", "label": "Relations" },
+    { "url": "/coulisses/", "label": "Coulisses" },
+    { "url": "/chiffres/", "label": "Chiffres" },
+    { "url": "/scenarios/", "label": "Scénarios" },
+    { "url": "/glossaire/", "label": "Glossaire" },
+    { "url": "/methode/", "label": "Méthode & sources" }
+  ]
+}

@@ -1,0 +1,42 @@
+---
+layout: base.njk
+titre: "Méthode & sources"
+permalink: /methode/
+description: "Comment ce site est fait : sources, recoupements, divergences relevées, principes éditoriaux et anonymat."
+---
+<p class="surtitre">Méthode &amp; sources</p>
+<h1>Comment ce site est fait</h1>
+
+<section class="prose">
+  <h2>Principes</h2>
+  <p><strong>Sourcer tout fait.</strong> Chaque date, chiffre ou citation renvoie à au moins un article de presse ou à une source officielle (Commission européenne, Palais, partis). Les citations sont courtes, datées et attribuées. Les traductions sont signalées.</p>
+  <p><strong>Séparer les faits de l'analyse.</strong> Les encadrés gris présentent des faits rapportés. Les encadrés rouges intitulés « Notre lecture » ou « Notre regard critique » sont des opinions, assumées comme telles.</p>
+  <p><strong>Ne ménager personne.</strong> Le ton est critique envers tous les acteurs, de la majorité comme de l'opposition, et les critiques visent des comportements publics documentés, jamais la vie privée.</p>
+  <p><strong>Recouper.</strong> Le site repose sur deux dossiers de travail rédigés de manière indépendante à partir de la presse belge francophone et néerlandophone, croisés entre eux puis complétés par des recherches supplémentaires le 27 novembre 2026. Les points de divergence sont listés ci-dessous.</p>
+
+  <h2>Anonymat et vie privée</h2>
+  <p>Ce site n'a pas d'auteur nommé. Il ne dépose aucun cookie, n'utilise aucun outil de mesure d'audience et ne charge aucune ressource externe (ni police, ni script, ni image distante). Les liens vers la presse portent les attributs <code>noreferrer</code> et <code>nofollow</code>.</p>
+
+  <h2 id="dossiers">Les dossiers de travail</h2>
+  <p>Deux synthèses de presse datées du 27 novembre 2026 ont servi de base : l'une s'appuie sur 77 sources, l'autre sur 74. Quand un fait ne repose que sur elles, il est signalé comme « Dossier de travail n°1 » ou « n°2 ». Leurs sources primaires figurent pour l'essentiel dans la bibliographie ci-dessous.</p>
+
+  <h2>Divergences relevées et arbitrages</h2>
+</section>
+<table class="tableau">
+  <thead><tr><th>Sujet</th><th style="text-align:left">Versions</th><th style="text-align:left">Retenu</th></tr></thead>
+  <tbody>
+  {% for d in divergences %}<tr><td><strong>{{ d.sujet }}</strong></td><td style="text-align:left">{{ d.versions }}</td><td style="text-align:left">{{ d.retenu }}</td></tr>{% endfor %}
+  </tbody>
+</table>
+
+<section class="prose">
+  <h2>Mettre à jour le site</h2>
+  <p>Le contenu se trouve dans des fichiers JSON (<code>src/_data/</code>) : chronologie, acteurs, relations, citations, chiffres, scénarios et sources. Ajouter un événement revient à ajouter une entrée dans <code>chrono.json</code> avec ses identifiants de sources. Le site se reconstruit automatiquement à chaque modification du dépôt.</p>
+
+  <h2>Bibliographie ({{ sources.length }} sources)</h2>
+</section>
+<ul class="biblio">
+{% for s in sources | sortByDate %}
+  <li><span class="d">{% if s.date %}{{ s.date }}{% else %}s.d.{% endif %}</span> · <span class="media">{{ s.media }}</span> · {% if s.url %}<a href="{{ s.url }}" rel="noopener noreferrer nofollow" target="_blank">{{ s.titre }}</a>{% else %}{{ s.titre }}{% endif %}</li>
+{% endfor %}
+</ul>

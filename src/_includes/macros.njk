@@ -1,0 +1,9 @@
+{% macro sources(ids, all) -%}
+{% if ids and ids.length %}<div class="sources">Sources :
+{%- for id in ids %}{% set s = id | src(all) %}{% if s %} {% if s.url %}<a href="{{ s.url }}" rel="noopener noreferrer nofollow" target="_blank">{{ s.media }}{% if s.date %}, {{ s.date | dateFr }}{% endif %}</a>{% else %}<a href="/methode/#dossiers">{{ s.media }}</a>{% endif %}{% if not loop.last %}<span class="sep">·</span>{% endif %}{% endif %}{% endfor %}
+</div>{% endif %}
+{%- endmacro %}
+
+{% macro puce(slug, partis) -%}
+{% set p = partis | findBy("slug", slug) %}{% if p %}<span class="puce-parti" style="background:{{ p.couleur }}">{{ p.nom }}</span>{% endif %}
+{%- endmacro %}

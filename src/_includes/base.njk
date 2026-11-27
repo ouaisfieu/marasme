@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr-BE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if titre %}{{ titre }} · {% endif %}{{ site.titre }} — {{ site.sousTitre }}</title>
+  <meta name="description" content="{{ description or site.description }}">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="{% if titre %}{{ titre }} · {% endif %}{{ site.titre }}">
+  <meta property="og:description" content="{{ description or site.description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_BE">
+  <meta name="theme-color" content="#1b1a17">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<div class="alerte" role="status">
+  <div class="wrap">
+    <span><span class="pastille" aria-hidden="true"></span>Gouvernement De Wever en sursis · échéance du 31 décembre : <b data-compte="{{ site.echeance }}" data-format="court">—</b></span>
+    <span>Prochain rendez-vous : lundi 30 novembre, 14 h · <b data-compte="{{ site.prochainRdv }}" data-format="court">—</b></span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <div>
+      <a class="logo" href="/">Marasme<span>.</span></a>
+      <p class="tagline">{{ site.sousTitre }}</p>
+    </div>
+    <div class="meta-maj">Mis à jour<strong>{{ site.miseAJour | dateFr }}, {{ site.miseAJourHeure }}</strong></div>
+  </div>
+</header>
+
+<nav class="principale" aria-label="Navigation principale">
+  <ul>
+    {%- for item in site.nav %}
+    <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+    {%- endfor %}
+  </ul>
+</nav>
+
+<main id="contenu">
+  <div class="wrap">
+    {{ content | safe }}
+  </div>
+</main>
+
+<footer class="pied">
+  <div class="wrap">
+    <div>
+      <p><strong>Marasme</strong> est un site éditorial anonyme et indépendant, sans affiliation partisane. Il ne ménage aucun camp : chaque fait est relié à sa source, et les opinions sont présentées comme telles.</p>
+      <p>Aucun cookie, aucun traceur, aucune police ni script externe. Les liens vers la presse s'ouvrent sans transmettre l'adresse de cette page.</p>
+    </div>
+    <div>
+      <p>Contenu sous licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="license noopener">CC BY-SA 4.0</a>. Citations courtes reproduites à titre d'information, avec leur source.</p>
+      <p><a href="/methode/">Méthode &amp; sources</a> · <a href="{{ site.depot }}" rel="noopener">Code source</a></p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/compte.js" defer></script>
+{% if scripts %}{% for s in scripts %}<script src="{{ s }}" defer></script>{% endfor %}{% endif %}
+</body>
+</html>

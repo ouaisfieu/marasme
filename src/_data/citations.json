@@ -1,0 +1,155 @@
+[
+ {
+  "qui": "Conner Rousseau",
+  "parti": "vooruit",
+  "date": "2026-11-27",
+  "texte": "Je ne participerai pas à la mascarade de lundi",
+  "contexte": "Devant des militants à Mortsel, à propos de la réunion convoquée par le Premier ministre.",
+  "genre": "menace",
+  "source": "libre-mascarade"
+ },
+ {
+  "qui": "Vooruit (entourage)",
+  "parti": "vooruit",
+  "date": "2026-11-26",
+  "texte": "Sinon, non.",
+  "contexte": "Réponse à la question de sa présence lundi, si les garanties sur la taxe des millionnaires et l'index ne sont pas données.",
+  "genre": "menace",
+  "source": "avenir-lundi"
+ },
+ {
+  "qui": "Maxime Prévot",
+  "parti": "le",
+  "date": "2026-10-10",
+  "texte": "Le plus gros problème n'est pas BDW ni la TVA, mais peut-être GLB",
+  "contexte": "Avant un kern, en visant Georges-Louis Bouchez par ses initiales (propos rapportés en anglais, traduits ici).",
+  "genre": "pique",
+  "source": "bt-glb"
+ },
+ {
+  "qui": "Frank Vandenbroucke",
+  "parti": "vooruit",
+  "date": "2026-11-16",
+  "texte": "belgicain ringard",
+  "contexte": "À la VRT, à propos de Bouchez, qui pèserait selon lui bien plus que Vooruit sur De Wever (« oubollige belgicist »).",
+  "genre": "pique",
+  "source": "21news-ringard"
+ },
+ {
+  "qui": "David Clarinval",
+  "parti": "mr",
+  "date": "2026-11-23",
+  "texte": "assez délirant",
+  "contexte": "Sur l'exigence d'excuses qu'il prête à Vandenbroucke, après l'échec du kern (« behoorlijk waanzinnig »). Vandenbroucke dément avoir exigé quoi que ce soit.",
+  "genre": "pique",
+  "source": "vrt-kern23"
+ },
+ {
+  "qui": "Une source de la majorité",
+  "parti": null,
+  "date": "2026-10-23",
+  "texte": "Frank Vandenbroucke fait son Bouchez",
+  "contexte": "Après un énième kern sans accord. Quatre partis seraient venus pour aboutir, un seul non.",
+  "genre": "pique",
+  "source": "dh-fait-son-bouchez"
+ },
+ {
+  "qui": "Bart De Wever",
+  "parti": "nva",
+  "date": "2026-11-22",
+  "texte": "Ces temps exigent des pompiers, pas des pyromanes",
+  "contexte": "Devant les militants de la N-VA, la veille du kern du 23 novembre.",
+  "genre": "alarme",
+  "source": "bx1-mahdi13"
+ },
+ {
+  "qui": "Bart De Wever",
+  "parti": "nva",
+  "date": "2026-11-25",
+  "texte": "s'échapper de ce gouvernement […] ne peut être une option",
+  "contexte": "En commission de la Chambre, avertissement adressé à Vooruit.",
+  "genre": "alarme",
+  "source": "avenir-echapper"
+ },
+ {
+  "qui": "Georges-Louis Bouchez",
+  "parti": "mr",
+  "date": "2026-11-25",
+  "texte": "Si ils veulent quelque chose, qu'ils le précisent",
+  "contexte": "Sur la « taxe des millionnaires » réclamée par Vooruit, qu'il juge floue.",
+  "genre": "pique",
+  "source": "vrt-anders"
+ },
+ {
+  "qui": "Valerie Van Peel",
+  "parti": "nva",
+  "date": "2026-11-17",
+  "texte": "Veulent-ils encore un accord ?",
+  "contexte": "La présidente de la N-VA met en doute la bonne foi de Vooruit (« Willen ze nog wel een akkoord? »).",
+  "genre": "pique",
+  "source": "vrt-vanpeel-wil"
+ },
+ {
+  "qui": "Frédéric De Gucht",
+  "parti": "anders",
+  "date": "2026-11-25",
+  "texte": "Je suis partant",
+  "contexte": "Le président d'Anders se propose pour remplacer Vooruit.",
+  "genre": "opportunisme",
+  "source": "rtbf-anders"
+ },
+ {
+  "qui": "François De Smet",
+  "parti": "defi",
+  "date": "2026-11-25",
+  "texte": "Il manque des adultes dans la pièce",
+  "contexte": "Le député DéFI sur la gestion de la crise budgétaire.",
+  "genre": "alarme",
+  "source": "bx1-defi"
+ },
+ {
+  "qui": "Jean Faniel (CRISP)",
+  "parti": null,
+  "date": "2026-11-25",
+  "texte": "habile d'inverser le rapport de force",
+  "contexte": "Le politologue sur la sortie de Vooruit.",
+  "genre": "analyse",
+  "source": "avenir-faniel"
+ },
+ {
+  "qui": "Maxime Prévot",
+  "parti": "le",
+  "date": "2026-09-21",
+  "texte": "cette note me paraît même indigeste",
+  "contexte": "Sur la note de départ du Premier ministre pour le conclave budgétaire.",
+  "genre": "pique",
+  "source": "dh-coupdefroid"
+ },
+ {
+  "qui": "Dave Sinardet (VUB)",
+  "parti": null,
+  "date": "2026-10-12",
+  "texte": "De Wever mist de creativiteit van Dehaene",
+  "contexte": "« De Wever manque de la créativité de Dehaene ». Le politologue parle d'un « gigantesque déjà-vu ».",
+  "genre": "analyse",
+  "source": "vrt-dejavu"
+ },
+ {
+  "qui": "Ridouane Chahid",
+  "parti": "ps",
+  "date": "2025-11-07",
+  "texte": "créer le chaos dans le pays",
+  "contexte": "Le député PS accusait déjà Bouchez lors de la crise budgétaire de 2025.",
+  "genre": "pique",
+  "source": "bx1-chahid"
+ },
+ {
+  "qui": "Tract du PTB",
+  "parti": "ptb",
+  "date": "2026-03-10",
+  "texte": "Ensemble, on peut arrêter les voleurs",
+  "contexte": "Toutes-boîtes « Wanted » présentant Prévot et Bouchez en criminels.",
+  "genre": "pique",
+  "source": "dh-wanted"
+ }
+]
